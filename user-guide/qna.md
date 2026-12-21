@@ -28,9 +28,9 @@ You can return to the Q&A list of any Qvio in your account by clicking it in Hom
 
 ## The Q&A panel
 
-<!-- screenshot: Q&A panel with numbered callouts (was image-20251017-175013.png) -->
+![The Q&A panel](./images/qna-panel.png)
 
-Along the top of the Q&A panel you will find:
+Along the top of the Q&A panel, from left to right, you will find:
 
 1. **Record count.** Shows the total number of Q&A records. When a search or filter is in effect, it shows the number of records found over the total. For example, 20 / 45 means 20 records shown out of 45.
 2. **Add new Q&A.** Creates a new record for you to type a question and answer.
@@ -40,9 +40,9 @@ Along the top of the Q&A panel you will find:
 6. **Gallery.** Shows or hides the media gallery panel.
 7. **Q&A More menu.** Controls how the Q&As are displayed, and lets you generate a set of Q&As, import or export, or delete all Q&A records.
 
-Before the first record is created, the Q&A panel shows buttons for creating Q&As.
+![The Q&A More menu](./images/qna-more-menu.png)
 
-<!-- screenshot: empty Q&A panel (was image-20251017-173153.png) -->
+Before the first record is created, the Q&A panel shows buttons for creating Q&As.
 
 ## Creating Q&As
 
@@ -71,7 +71,7 @@ Q&As can be imported from a CSV file with two columns: one for the question and 
 
 ## Parts of a Q&A record
 
-<!-- screenshot: Q&A record with numbered callouts (was image-20251017-182117.png) -->
+![A Q&A record](./images/qna-record.png)
 
 1. Question.
 2. Answer.
@@ -86,8 +86,7 @@ Q&As can be imported from a CSV file with two columns: one for the question and 
 
 Click the tag icon to open the tags window, where you can search for a tag or add a new one.
 
-<!-- screenshot: tag icon (was image-20251022-220141.png) -->
-<!-- screenshot: tags window (was image-20251017-231442.png) -->
+![The tags window on a Q&A record](./images/qna-tags.png)
 
 As you start typing a tag name, Qvio searches for an existing tag. If there is none, press Return to create the tag and add it to the record. Press Escape, or click anywhere else on the page, to close the tags window.
 
@@ -104,23 +103,17 @@ By default, each new Qvio has a tag labeled "general", which you can rename or d
 3. Press Enter or click the new tag name.
 4. Press Escape, or click anywhere else on the page, to close the tags window.
 
-<!-- screenshot: adding a tag (was image-20251022-233619.png) -->
-
 ### Select an existing tag
 
 1. Click the tag icon on a Q&A record.
 2. Click a tag in the tag list, or type to search the list.
 3. Press Escape or click on the page.
 
-<!-- screenshot: selecting a tag (was image-20251110-195502.png) -->
-
 ### Remove a tag
 
 1. Click the tag icon on a Q&A record.
 2. Click the "x" on the tag you want to remove.
 3. Press Escape or click on the page.
-
-<!-- screenshot: removing a tag (was image-20251018-001232.png) -->
 
 ### Rename a tag
 
@@ -130,8 +123,6 @@ By default, each new Qvio has a tag labeled "general", which you can rename or d
 4. Edit the tag name in the window that opens.
 5. Press Escape or click on the page.
 
-<!-- screenshot: renaming a tag (was image-20251022-234236.png) -->
-
 ### Delete a tag
 
 1. Click the tag icon on a Q&A record.
@@ -139,8 +130,6 @@ By default, each new Qvio has a tag labeled "general", which you can rename or d
 3. Click the tag More menu (three horizontal dots).
 4. Click **Delete**.
 5. Press Escape or click on the page.
-
-<!-- screenshot: deleting a tag (was image-20251022-234108.png) -->
 
 ### Change a tag color
 
@@ -150,22 +139,15 @@ By default, each new Qvio has a tag labeled "general", which you can rename or d
 4. Select a new color.
 5. Press Escape or click on the page.
 
-<!-- screenshot: changing a tag color (was image-20251022-234620.png) -->
-
 ## Visibility
-
-<!-- screenshot: visibility button (was image-20251022-234740.png) -->
 
 The visibility button cycles through three options: show, hidden and pinned. This setting determines whether and how the question appears in the Common Questions list, which is shown after the viewer selects the Ask Me button.
 
-<!-- screenshot: Common Questions list (was image-20251023-000344.png) -->
+![The Common Questions list a viewer sees after selecting Ask Me](./images/ask-me-panel.png)
 
 1. Click the visibility icon to change the Q&A record to **hidden**. A hidden question does not appear in the Common Questions list.
 2. Click again to change the record to **pinned**. A pinned question appears at the top of the Common Questions list.
 3. Click the pin to change back to **show**.
-
-<!-- screenshot: hidden state (was image-20251022-235114.png) -->
-<!-- screenshot: pinned state (was image-20251022-235614.png) -->
 
 ## Attachments
 
@@ -178,8 +160,6 @@ Attachments let you show different types of media along with an answer. There ar
 | Video segment | Plays a portion of the main video. |
 | Web URL | Shows a web page with the answer. |
 
-<!-- screenshots: the four attachment type icons (were image-20251024-175004.png, image-20251024-174203.png, image-20251024-161932.png, image-20251024-161903.png) -->
-
 The icon shown on the Q&A record indicates the attachment type.
 
 When there is an attachment, the text of the answer (if any) is not displayed but is still spoken. For a video or video segment, any text answer is spoken first and then the video plays. A text answer is not required.
@@ -188,18 +168,14 @@ Images and videos can be added to Q&As from the gallery by drag-and-drop. Select
 
 Alternatively, click the paperclip icon and choose an option from the menu.
 
-<!-- screenshot: attachment menu (was image-20251023-221423.png) -->
+![The attachment menu on a Q&A record](./images/qna-attachment-menu.png)
 
 - **Image** opens the media gallery (if it is closed) and filters the list to images. Select an item and click **Select**.
 - **Video** does the same, but filters the list to videos.
 - **Video Segment** opens a window where you set the start and end time of the part of the video to play with the answer. Drag the yellow start and end triangles to the positions you want, or use the set start and set end time buttons. Click **Save Segment**.
 - **Web URL** lets you specify a web page to show with the answer. Enter a web address and click **OK**.
 
-<!-- screenshot: selecting media from the gallery (was image-20251023-231158.png) -->
-
 Once an attachment has been added, you can view, replace or clear it by clicking the attachment button and selecting from the menu.
-
-<!-- screenshot: attachment options (was image-20251024-181516.png) -->
 
 See also [Media gallery](./media-gallery.md).
 
@@ -207,19 +183,15 @@ See also [Media gallery](./media-gallery.md).
 
 Click the **Search** button to search through all your Q&As.
 
-<!-- screenshot: Search button (was image-20251030-235221.png) -->
-
 Type a search term and press Return, or click the Search button.
 
 All records that contain the search term are listed and the matches are highlighted. The number of records is shown just above the search field.
 
-<!-- screenshot: search results (was image-20251031-000640.png) -->
+![Q&A search results with the matches highlighted](./images/qna-search.png)
 
 **Note:** Search terms are not case sensitive.
 
 To search and replace text, click the down caret on the right side of the search field. Enter the replacement text and click **Replace All**.
-
-<!-- screenshot: search and replace (was image-20251031-000732.png) -->
 
 Click **Clear** to close and clear the search.
 
@@ -227,17 +199,16 @@ Click **Clear** to close and clear the search.
 
 Click the **Filter** button to show the ways Q&A records can be filtered.
 
-<!-- screenshot: Filter button (was image-20251109-235038.png) -->
-
 You can combine several filter criteria by selecting more than one button.
 
-<!-- screenshot: filter options (was image-20251109-235149.png) -->
+![The Q&A filter options](./images/qna-filter.png)
 
 - **Date.** Filter by date created or modified. Set a start and end date by clicking in either date field.
 - **Tag.** Select one or more tags. Click **None** to list all records that do not have any tags.
 - **Attachment.** Show records that have an attachment, or click **None** to show those that do not.
 - **Pinned.** Show records that are pinned.
 - **Hidden.** Show records that are hidden.
+- **Unreviewed.** Show records marked as unreviewed.
 
 Filters stay in effect until you click **Clear**.
 
@@ -245,11 +216,9 @@ Filters stay in effect until you click **Clear**.
 
 Click the **Sort** button to sort Q&A records.
 
-<!-- screenshot: Sort button (was image-20251109-235327.png) -->
-
 Records can be sorted by created or modified date, ascending or descending. Click again to change the sort direction.
 
-<!-- screenshot: sort options (was image-20251109-235447.png) -->
+![The Q&A sort options](./images/qna-sort.png)
 
 Click **Clear** to return to unsorted.
 
@@ -257,11 +226,7 @@ Click **Clear** to return to unsorted.
 
 You can select several Q&A records at once to make bulk changes. Click and hold the mouse button until the first record is selected, then click additional records to select more. Hold the Shift key to select a continuous range.
 
-<!-- screenshot: multiple records selected (was image-20251102-225621.png) -->
-
 The selection bar appears at the bottom of the window and shows the number of selected records.
-
-<!-- screenshot: selection bar (was image-20251102-225759.png) -->
 
 Click one of the icons to change the selected records. When you are finished, click **Exit** to deselect the records.
 
@@ -269,11 +234,10 @@ Click one of the icons to change the selected records. When you are finished, cl
 
 Each Q&A record has its own More menu.
 
-<!-- screenshot: Q&A Record More menu (was image-20251102-230023.png) -->
+![The More menu on a Q&A record](./images/qna-record-more-menu.png)
 
-In addition to the functions that duplicate the icon buttons on the record, the menu has:
+The menu has Info, Attach, Select, Pin, Hide, Play answer, Preview Response, Enhance Answer, Clear Enhancement, AI Assistant and Delete. Several duplicate the icon buttons on the record. Among the others:
 
-- **Info** to show additional information.
-- **Play answer** to hear what your answer will sound like.
-- **Regenerate** to regenerate the audio for the answer.
-- **Delete** to delete the Q&A record.
+- **Info** shows additional information.
+- **Play answer** lets you hear what your answer will sound like.
+- **Delete** deletes the Q&A record.

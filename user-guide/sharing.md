@@ -14,37 +14,29 @@ There are several places where you can change the share setting of a Qvio.
 
 Change the share setting and copy a share link from any Qvio card in the Library or All Qvios section.
 
-<!-- screenshot: Qvio card (was image-20251111-002818.png) -->
-
 Click the drop-down menu to switch between public, private and unlisted.
 
-<!-- screenshot: share setting menu (was image-20251111-003016.png) -->
+![The share setting menu on a Qvio card](./images/library-card-share-menu.png)
 
 Click the link button to copy the URL to the clipboard.
 
-<!-- screenshot: link button (was image-20251111-003358.png) -->
-
 Click the more button to open the full share window.
-
-<!-- screenshot: more button (was image-20251111-003518.png) -->
 
 ## From Edit mode
 
 In Edit mode you can change the share setting above the video area.
 
-<!-- screenshot: share setting in Edit mode (was image-20251111-001522.png) -->
-
 ## From Properties
 
 Select the **Properties** tab and click the chevron on the **Sharing** section to show the options. See [Properties](./properties.md#sharing).
 
-<!-- screenshot: Sharing section in Properties (was image-20251111-021549.png) -->
+![The Sharing section in Properties](./images/properties-sharing.png)
 
 ## Share window
 
 The **Share** button opens the full share window, which gives you more ways to share a Qvio.
 
-<!-- screenshot: share window (was image-20251111-004644.png) -->
+![The share window, Social tab](./images/share-social.png)
 
 ### Social share
 
@@ -54,23 +46,29 @@ For the options you can add to a share link, such as a start time, see [Watch pa
 
 ### Embed
 
-Copy the code to embed the Qvio on a web page.
+Choose **Responsive size** or **Fixed size**, then copy the code to embed the Qvio on a web page.
 
-<!-- screenshot: embed tab (was image-20251111-005129.png) -->
+![The share window, Embed tab](./images/share-embed.png)
 
 See [Embedding Qvio videos](../embedding/EMBEDDING_QVIO_GUIDE.md) for the full embedding guide.
+
+You can also embed only the Q&A, without the video player.
+
+**Video tutorial: [Embed Qvio Q&A on your website](https://qvio.hia.ai/watch?v=WJCQ7wMaThuWVAfqYoac9A)** (1:05)
+
+<a href="https://qvio.hia.ai/watch?v=WJCQ7wMaThuWVAfqYoac9A"><img src="./images/tutorials/embed-qna.jpg" width="480" alt="Watch: Embed Qvio Q&A on your website"></a>
 
 ### QR code
 
 Click the download button to download a QR code image for the Qvio.
 
-<!-- screenshot: QR code tab (was image-20251111-005259.png) -->
+![The share window, QR Code tab](./images/share-qr.png)
 
 ### Unique codes
 
 Generate a series of unique codes so you can track activity by individual code.
 
-<!-- screenshot: unique codes tab (was image-20251111-005519.png) -->
+![The share window, Unique Codes tab](./images/share-unique-codes.png)
 
 1. Enter the number of unique codes you need.
 2. Select **Generate**.

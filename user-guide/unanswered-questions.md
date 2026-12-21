@@ -16,15 +16,9 @@ Whether the LLM can be used is set in [Properties](./properties.md#llm).
 
 When the Qvio cannot answer a question, the question is added to the Unanswered Questions list on the Home page. From there you can review these questions and decide whether to add them to your Q&As.
 
-<!-- screenshot: Unanswered Questions list (was image-20251117-024710.png) -->
-
 If it is a valid question, add it to your Q&A set by clicking the plus button.
 
-<!-- screenshot: plus button (was image-20251117-023804.png) -->
-
 The question is added to your Q&As and you will need to provide an answer.
-
-<!-- screenshot: new Q&A record awaiting an answer (was image-20251117-023855.png) -->
 
 If you do not want to add the question, click the checkmark button to mark it as reviewed and remove it from the list.
 
