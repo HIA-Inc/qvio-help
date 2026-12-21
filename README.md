@@ -31,7 +31,8 @@ Qvio is an AI-powered video platform that transforms how you create, manage, and
 
 | Guide | Description |
 |-------|-------------|
-| [Qvio User Guide](https://hia-ai.atlassian.net/wiki/external/YzYwZTMwNTk2MzQ5NGVlMmJlN2ZlZDA1YmY1OThkZjQ) | Comprehensive guide covering Qvio features, video management, and platform usage |
+| [Teams](./teams/Teams_2.0_User_Guide.md) | Working in teams: roles, permissions, invitations and team billing |
+| [Qvio User Guide](./user-guide/README.md) | Creating, editing, sharing and measuring Qvios: Q&As, media, overlays, insights, properties, playlists and analytics |
 
 ## Quick Links
 
